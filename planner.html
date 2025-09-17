@@ -1,0 +1,49 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quick Study Planner</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="planner-container">
+        <header>
+            <h1>QUICK STUDY PLANNER</h1>
+            <div class="header-info">
+                <span id="current-date"></span>
+                <span id="total-study-time">TOTAL STUDY TIME: 0h</span>
+            </div>
+        </header>
+
+        <section class="add-session">
+            <h2>Add study session</h2>
+            <input type="text" id="subject" placeholder="Subject">
+            <input type="time" id="start-time">
+            <input type="number" id="duration" placeholder="Duration (h)" min="1">
+            <input type="color" id="color-picker">
+            <button onclick="addSession()" title="add session to plan">Add</button>
+        </section>
+
+        <section class="schedule">
+            <h2>Visual Schedule</h2>
+            <div id="schedule-list"></div>
+        </section>
+
+        <section class="progress">
+            <div id="progress-bar-container">
+                <div id="progress-bar"></div>
+            </div>
+            <p id="progress-text">Progress: 0%</p>
+        </section>
+
+        <section class="controls">
+            <button onclick="savePlan()" title="save plan ">Save Plan</button>
+            <button onclick="resetDay()"  title="reset all plans">Reset Day</button>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

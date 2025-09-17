@@ -1,0 +1,59 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f8f8;
+    margin: 0;
+    padding: 0;
+}
+
+.planner-container {
+    width: 80%;
+    margin: auto;
+    padding: 20px;
+    background-color: #e0f2f1;
+    border-radius: 8px;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.add-session, .schedule, .progress, .controls {
+    margin-top: 20px;
+}
+
+#schedule-list div {
+    background-color: #b2dfdb;
+    margin: 5px 0;
+    padding: 10px;
+    border-radius: 5px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+#progress-bar-container {
+    width: 100%;
+    background-color: #ccc;
+    border-radius: 5px;
+    overflow: hidden;
+}
+
+#progress-bar {
+    width: 0%;
+    height: 20px;
+    background-color: #66bb6a;
+}
+
+button {
+    margin: 5px;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    opacity: 0.75;
+}
